@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twine &amp; Crumb</title>
+<meta name="description" content="Custom cakes and bake sale boxes, made to order in Trenton, Ohio and nearby.">
+<meta name="theme-color" content="#F2BFC0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='15' cy='20' r='10' fill='%23B42B4E'/%3E%3Cpath d='M16 11C17 5 22 3 27 3' stroke='%2321409A' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#main">Twine &amp; Crumb</a>
+  <nav aria-label="Main">
+    <a href="#cakes">Cakes</a>
+    <a href="#boxes">Bake boxes</a>
+    <a href="#how">How it works</a>
+    <a class="btn btn-small" href="#order">Order</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="layer tiles" data-speed="0.35"></div>
+  <div class="layer shelf" data-speed="0.22" data-depth="6" data-art="shelf" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <h1 id="hero-title">Cake for the people you actually know</h1>
+    <p>Custom cakes and bake sale boxes, baked to order in Trenton, Ohio and nearby. Private orders only, so your date gets the whole kitchen.</p>
+    <p class="actions"><a class="btn" href="#cakes">Design your cake</a> <a class="link" href="#boxes">See bake boxes</a></p>
+  </div>
+  <div class="layer showpiece" data-depth="12" data-art="showpiece" role="img" aria-label="Illustration of a three tier cake with cherries on a blue cake stand"></div>
+  <div class="cloth" aria-hidden="true"></div>
+  <div class="layer front front-left" data-speed="-0.12" data-depth="24" data-art="parcel" aria-hidden="true"></div>
+  <div class="layer front front-right" data-speed="-0.2" data-depth="30" data-art="plate" aria-hidden="true"></div>
+</section>
+
+<section id="cakes" class="builder" aria-labelledby="cakes-title">
+  <div class="section-head">
+    <h2 id="cakes-title">Build the cake, then look inside it</h2>
+    <p>Every choice redraws the cake. The cut slice shows your sponge and filling.</p>
+  </div>
+  <div class="builder-grid">
+    <figure class="stage">
+      <div id="preview" role="img" aria-label="Preview of your cake"></div>
+      <figcaption aria-live="polite">
+        <span id="summary"></span>
+        <strong>From <span id="price"></span></strong>
+      </figcaption>
+    </figure>
+    <form id="builder" class="options">
+      <fieldset><legend>Size</legend><div class="chips"><label class="chip"><input type="radio" name="size" value="six"><span>6 inch, one tier <small>serves 12</small></span></label>
+<label class="chip"><input type="radio" name="size" value="eight" checked><span>8 inch, one tier <small>serves 24</small></span></label>
+<label class="chip"><input type="radio" name="size" value="two"><span>Two tiers <small>serves 36</small></span></label>
+<label class="chip"><input type="radio" name="size" value="three"><span>Three tiers <small>serves 66</small></span></label></div></fieldset>
+      <fieldset><legend>Sponge</legend><div class="chips"><label class="chip"><input type="radio" name="sponge" value="vanilla" checked><span><i style="--c:#F3D58C"></i>Vanilla bean</span></label>
+<label class="chip"><input type="radio" name="sponge" value="chocolate"><span><i style="--c:#5A3326"></i>Dark chocolate</span></label>
+<label class="chip"><input type="radio" name="sponge" value="lemon"><span><i style="--c:#F7E36A"></i>Lemon</span></label>
+<label class="chip"><input type="radio" name="sponge" value="spice"><span><i style="--c:#B9763F"></i>Brown sugar spice</span></label></div></fieldset>
+      <fieldset><legend>Filling</legend><div class="chips"><label class="chip"><input type="radio" name="filling" value="raspberry" checked><span><i style="--c:#B42B4E"></i>Raspberry jam</span></label>
+<label class="chip"><input type="radio" name="filling" value="cherry"><span><i style="--c:#7E1631"></i>Cherry preserves</span></label>
+<label class="chip"><input type="radio" name="filling" value="fudge"><span><i style="--c:#2E1710"></i>Chocolate fudge</span></label>
+<label class="chip"><input type="radio" name="filling" value="cookies"><span><i style="--c:#CFC6BC"></i>Cookies and cream</span></label></div></fieldset>
+      <fieldset><legend>Frosting</legend><div class="chips"><label class="chip"><input type="radio" name="frosting" value="vanilla" checked><span><i style="--c:#FFF4DC"></i>Vanilla buttercream</span></label>
+<label class="chip"><input type="radio" name="frosting" value="strawberry"><span><i style="--c:#EE9AA4"></i>Strawberry buttercream</span></label>
+<label class="chip"><input type="radio" name="frosting" value="chocolate"><span><i style="--c:#7A4A37"></i>Chocolate buttercream</span></label>
+<label class="chip"><input type="radio" name="frosting" value="cobalt"><span><i style="--c:#8FA6E0"></i>Tinted blue vanilla</span></label></div></fieldset>
+      <fieldset><legend>Finishing touches</legend><div class="chips"><label class="chip"><input type="checkbox" name="finish" value="cherries"><span>Cherries <small>+$8</small></span></label>
+<label class="chip"><input type="checkbox" name="finish" value="sprinkles"><span>Sprinkles <small>+$5</small></span></label>
+<label class="chip"><input type="checkbox" name="finish" value="flowers"><span>Piped flowers <small>+$18</small></span></label>
+<label class="chip"><input type="checkbox" name="finish" value="drip"><span>Chocolate drip <small>+$10</small></span></label></div></fieldset>
+      <button class="btn" type="button" id="add-cake">Add this cake to my order</button>
+    </form>
+  </div>
+</section>
+
+<section class="interlude" aria-labelledby="table-title">
+  <div class="drift d1" data-drift="0.28" data-art="cookie" aria-hidden="true"></div>
+  <div class="drift d2" data-drift="-0.18" data-art="cherry" aria-hidden="true"></div>
+  <div class="drift d3" data-drift="0.12" data-art="cupcake" aria-hidden="true"></div>
+  <div class="drift d4" data-drift="-0.3" data-art="cookie" aria-hidden="true"></div>
+  <div class="drift d5" data-drift="0.22" data-art="cherry" aria-hidden="true"></div>
+  <h2 id="table-title">Bring the table everyone crowds around</h2>
+  <p>School fundraisers, church socials, office parties, porch pickups. Order by the box and we wrap it ready to hand out or sell.</p>
+</section>
+
+<section id="boxes" class="boxes" aria-labelledby="boxes-title">
+  <div class="section-head">
+    <h2 id="boxes-title">Bake boxes</h2>
+    <p>Set how many you want. They go straight onto your order below.</p>
+  </div>
+  <ul class="menu">
+<li class="item">
+  <div class="item-art" data-art="cookies" aria-hidden="true"></div>
+  <div class="item-text"><h3>Cookie box</h3><p>A dozen, up to three flavors: brown butter chocolate chip, snickerdoodle, oatmeal cherry.</p></div>
+  <p class="item-price">$24</p>
+  <div class="qty"><button type="button" data-step="-1" aria-label="Remove one Cookie box">&minus;</button>
+    <input type="number" inputmode="numeric" min="0" max="20" value="0" name="box_cookies" aria-label="Cookie box quantity">
+    <button type="button" data-step="1" aria-label="Add one Cookie box">+</button></div>
+</li>
+<li class="item">
+  <div class="item-art" data-art="cupcakes" aria-hidden="true"></div>
+  <div class="item-text"><h3>Cupcake box</h3><p>A dozen with piped buttercream. Tell us your sponge in the notes.</p></div>
+  <p class="item-price">$36</p>
+  <div class="qty"><button type="button" data-step="-1" aria-label="Remove one Cupcake box">&minus;</button>
+    <input type="number" inputmode="numeric" min="0" max="20" value="0" name="box_cupcakes" aria-label="Cupcake box quantity">
+    <button type="button" data-step="1" aria-label="Add one Cupcake box">+</button></div>
+</li>
+<li class="item">
+  <div class="item-art" data-art="bars" aria-hidden="true"></div>
+  <div class="item-text"><h3>Brownies and blondies</h3><p>Twelve thick squares, cut and wrapped one by one for easy selling.</p></div>
+  <p class="item-price">$30</p>
+  <div class="qty"><button type="button" data-step="-1" aria-label="Remove one Brownies and blondies">&minus;</button>
+    <input type="number" inputmode="numeric" min="0" max="20" value="0" name="box_bars" aria-label="Brownies and blondies quantity">
+    <button type="button" data-step="1" aria-label="Add one Brownies and blondies">+</button></div>
+</li>
+<li class="item">
+  <div class="item-art" data-art="pie" aria-hidden="true"></div>
+  <div class="item-text"><h3>Fruit pie</h3><p>Nine inch, double crust. Apple, cherry or mixed berry.</p></div>
+  <p class="item-price">$22</p>
+  <div class="qty"><button type="button" data-step="-1" aria-label="Remove one Fruit pie">&minus;</button>
+    <input type="number" inputmode="numeric" min="0" max="20" value="0" name="box_pie" aria-label="Fruit pie quantity">
+    <button type="button" data-step="1" aria-label="Add one Fruit pie">+</button></div>
+</li>
+<li class="item">
+  <div class="item-art" data-art="table" aria-hidden="true"></div>
+  <div class="item-text"><h3>Dessert table</h3><p>Sixty small pieces, mixed, for showers, offices and fundraisers.</p></div>
+  <p class="item-price">$140</p>
+  <div class="qty"><button type="button" data-step="-1" aria-label="Remove one Dessert table">&minus;</button>
+    <input type="number" inputmode="numeric" min="0" max="20" value="0" name="box_table" aria-label="Dessert table quantity">
+    <button type="button" data-step="1" aria-label="Add one Dessert table">+</button></div>
+</li>
+  </ul>
+</section>
+
+<section id="how" class="how" aria-labelledby="how-title">
+  <h2 id="how-title">How ordering works</h2>
+  <ol>
+    <li><h3>Send your request</h3><p>Pick a date at least 7 days out and tell us what you have in mind.</p></li>
+    <li><h3>Get a quote</h3><p>We reply by email with the final price, including any custom decoration.</p></li>
+    <li><h3>Hold your date</h3><p>A 50% deposit books it. The rest is due at handoff.</p></li>
+    <li><h3>Pick up or delivery</h3><p>Pickup address is sent with your confirmation. Local delivery is $15.</p></li>
+  </ol>
+</section>
+
+<section id="order" class="order" aria-labelledby="order-title">
+  <div class="order-intro">
+    <h2 id="order-title">Request your order</h2>
+    <p>Nothing is charged now. You'll get a quote first.</p>
+    <div class="ticket" aria-live="polite">
+      <h3 id="ticket-title" tabindex="-1">Your order</h3>
+      <ul id="lines"></ul>
+      <p class="total"><span>Estimate</span> <strong id="total">$0</strong></p>
+    </div>
+  </div>
+  <form id="order-form" action="order.php" method="post" novalidate>
+    <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+    <label>Phone, optional<input name="phone" type="tel" autocomplete="tel" maxlength="30"></label>
+    <label>Date you need it<input name="date" type="date" required></label>
+    <fieldset class="wide"><legend>Handoff</legend><div class="chips">
+      <label class="chip"><input type="radio" name="handoff" value="pickup" checked><span>Pickup</span></label>
+      <label class="chip"><input type="radio" name="handoff" value="delivery"><span>Delivery <small>+$15</small></span></label>
+    </div></fieldset>
+    <label class="wide" id="address-field" hidden>Delivery address<input name="address" autocomplete="street-address" maxlength="200"></label>
+    <label class="wide">Allergies, optional<input name="allergies" maxlength="200"></label>
+    <label class="wide">Flavors, theme, message on the cake, anything else<textarea name="notes" rows="4" maxlength="1500"></textarea></label>
+    <p class="hp" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></p>
+    <p class="note wide">Our kitchen handles wheat, eggs, milk, soy, peanuts and tree nuts, so we can't promise any item is free of them.</p>
+    <p class="wide needs-js"><button class="btn" type="submit">Send request</button></p>
+    <div id="status" class="status wide" role="status" tabindex="-1" hidden></div>
+    <noscript><style>.needs-js{display:none}</style><p class="wide">To order, email <a href="mailto:orders@localgrowth.help">orders@localgrowth.help</a>.</p></noscript>
+  </form>
+</section>
+
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Good to know</h2>
+  <div>
+    <details><summary>How far ahead should I order?</summary><p>At least 7 days. For tiered cakes and holiday weekends, a few weeks is safer.</p></details>
+    <details><summary>Can you match a theme or a photo?</summary><p>Describe it in your request. We'll confirm what's possible and price it in the quote, and you can attach pictures when you reply.</p></details>
+    <details><summary>How should I store my cake?</summary><p>Keep it boxed, somewhere cool and out of the sun. Buttercream is best served at room temperature.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="brand">Twine &amp; Crumb</p>
+  <p>Made to order in Trenton, Ohio and nearby.<br><a href="mailto:orders@localgrowth.help">orders@localgrowth.help</a></p>
+</footer>
+
+<script type="application/json" id="site-data">{"name": "Twine & Crumb", "email": "orders@localgrowth.help", "area": "Trenton, Ohio and nearby", "pickup": "Pickup address is sent with your confirmation.", "deliveryFee": 15, "leadDays": 7, "depositPercent": 50, "sizes": [{"id": "six", "label": "6 inch, one tier", "serves": 12, "price": 55, "tiers": [6]}, {"id": "eight", "label": "8 inch, one tier", "serves": 24, "price": 80, "tiers": [8]}, {"id": "two", "label": "Two tiers", "serves": 36, "price": 150, "tiers": [8, 6]}, {"id": "three", "label": "Three tiers", "serves": 66, "price": 260, "tiers": [10, 8, 6]}], "sponges": [{"id": "vanilla", "label": "Vanilla bean", "color": "#F3D58C"}, {"id": "chocolate", "label": "Dark chocolate", "color": "#5A3326"}, {"id": "lemon", "label": "Lemon", "color": "#F7E36A"}, {"id": "spice", "label": "Brown sugar spice", "color": "#B9763F"}], "fillings": [{"id": "raspberry", "label": "Raspberry jam", "color": "#B42B4E"}, {"id": "cherry", "label": "Cherry preserves", "color": "#7E1631"}, {"id": "fudge", "label": "Chocolate fudge", "color": "#2E1710"}, {"id": "cookies", "label": "Cookies and cream", "color": "#CFC6BC"}], "frostings": [{"id": "vanilla", "label": "Vanilla buttercream", "color": "#FFF4DC"}, {"id": "strawberry", "label": "Strawberry buttercream", "color": "#EE9AA4"}, {"id": "chocolate", "label": "Chocolate buttercream", "color": "#7A4A37"}, {"id": "cobalt", "label": "Tinted blue vanilla", "color": "#8FA6E0"}], "finishes": [{"id": "cherries", "label": "Cherries", "price": 8}, {"id": "sprinkles", "label": "Sprinkles", "price": 5}, {"id": "flowers", "label": "Piped flowers", "price": 18}, {"id": "drip", "label": "Chocolate drip", "price": 10}], "boxes": [{"id": "cookies", "label": "Cookie box", "detail": "A dozen, up to three flavors: brown butter chocolate chip, snickerdoodle, oatmeal cherry.", "price": 24}, {"id": "cupcakes", "label": "Cupcake box", "detail": "A dozen with piped buttercream. Tell us your sponge in the notes.", "price": 36}, {"id": "bars", "label": "Brownies and blondies", "detail": "Twelve thick squares, cut and wrapped one by one for easy selling.", "price": 30}, {"id": "pie", "label": "Fruit pie", "detail": "Nine inch, double crust. Apple, cherry or mixed berry.", "price": 22}, {"id": "table", "label": "Dessert table", "detail": "Sixty small pieces, mixed, for showers, offices and fundraisers.", "price": 140}]}</script>
+<script src="assets/art.js" defer></script>
+<script src="assets/main.js" defer></script>
+</body>
+</html>
